@@ -1,0 +1,43 @@
+{
+  "name": "pi-models-ui",
+  "version": "1.0.0",
+  "description": "Pi extension: a two-level (provider → model category) model picker and manager — /models command with collapsible groups, tiering (T1/T2/T3), search, and a status-bar widget showing the current model, price and thinking level.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "model",
+    "model-manager",
+    "model-picker",
+    "ui",
+    "tui"
+  ],
+  "license": "MIT",
+  "author": "DHcurry",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DHcurry/pi-models-ui.git"
+  },
+  "homepage": "https://github.com/DHcurry/pi-models-ui#readme",
+  "bugs": {
+    "url": "https://github.com/DHcurry/pi-models-ui/issues"
+  },
+  "type": "module",
+  "files": [
+    "extensions/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/model-manager.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
